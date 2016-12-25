@@ -6,3 +6,6 @@ In case it is intended that data is automatically copied to the clipboard, the a
 ### Blocking of Screenshots
 Apps that are dealing with data like passwords or PINs should prevent screenshots.
 This question on [stackoverflow](https://stackoverflow.com/questions/9822076/how-do-i-prevent-android-taking-a-screenshot-when-my-app-goes-to-the-background) explains how to block screenshots. 
+
+### Using of intent instead of a permission
+In some cases the usage of a permission can be saved by using intent instead. For example pictures of the gallery could be accessed via intent instead of using the camera permission to take a picture. There are many such scenarios. However, usability must be taken into consideration. 
