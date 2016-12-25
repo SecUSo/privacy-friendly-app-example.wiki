@@ -1,0 +1,3 @@
+The colours of a Piracy Friendly App are listed in [colors.xml](https://github.com/SecUSo/privacy-friendly-app-example/blob/master/app/src/main/res/values/colors.xml)
+
+We recommend to copy this file into the new application. Android automatically sets `colorPrimary`, `colorPrimaryDark` and `colorAccent` automatically. All other colours are listed in the file. Privacy Friendly App Example furthermore contains drawables for buttons and guidelines for other objects. To explore this we recommend to install the newest version of Privacy Friendly App Examples from [Releases](https://github.com/SecUSo/privacy-friendly-app-example/releases) and explore the design. 
